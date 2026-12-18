@@ -1,0 +1,15 @@
+<!DOCTYPE html><html lang="id"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Register - PR SMART</title><link rel="stylesheet" href="css/style.css"><link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet"></head><body><section id="authScreen" class="auth-screen"><div class="auth-card"><div class="auth-logo">✦ PR SMART</div><p class="auth-label">YOUR LEARNING SPACE</p><form hidden="" id="registerForm">
+<h1>Create Account</h1>
+<p>Buat akun untuk memulai perjalanan belajarmu.</p>
+<label>Nama Lengkap</label>
+<input id="registerName" placeholder="Nama lengkap" required="" type="text"/>
+<label>Email</label>
+<input id="registerEmail" placeholder="Masukkan email" required="" type="email"/>
+<label>Password</label>
+<div class="password-field"><input id="registerPassword" minlength="6" placeholder="Minimal 6 karakter" required="" type="password"/><button aria-label="Tampilkan password" aria-pressed="false" class="toggle-password" title="Tampilkan password" type="button"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12Z"></path><circle cx="12" cy="12" r="3"></circle></svg></button></div>
+<label>Konfirmasi Password</label>
+<div class="password-field"><input id="confirmPassword" placeholder="Ulangi password" required="" type="password"/><button aria-label="Tampilkan password" aria-pressed="false" class="toggle-password" title="Tampilkan password" type="button"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12Z"></path><circle cx="12" cy="12" r="3"></circle></svg></button></div>
+<p class="auth-error" id="registerError"></p>
+<button type="submit">Register →</button>
+<div class="auth-switch">Sudah punya akun? <a href="index.html">Login sekarang</a></div>
+</form></div></section><script src="js/auth.js"></script></body></html>

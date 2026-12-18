@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Tasks - PR SMART</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+    <div class="brand"><div class="brand-icon">✦</div><div>FATHAN <span>PR SMART</span></div></div>
+    <div class="profile"><div class="avatar">🎓</div><div><strong id="sidebarUserName">Fathan</strong><small>Learning Account</small></div></div>
+    <p class="menu-label">WORKSPACE</p>
+    <nav>
+      <a class="nav" href="dashboard.html">⌂ <span>Overview</span></a>
+      <a class="nav active" href="my-task.html">▤ <span>My Tasks</span></a>
+      <a class="nav" href="analytics.html">◈ <span>Analytics</span></a>
+      <a class="nav" href="deadline.html">▦ <span>Deadline</span></a>
+    </nav>
+    <div class="sidebar-bottom"><div class="mini-card"><div class="mini-icon">✧</div><strong>Study Smarter!</strong><p>Small progress every day creates big results.</p></div><small class="copyright">© 2026 PR SMART</small></div>
+  </aside>
+
+  <main class="main">
+    <header class="topbar">
+      <div><p class="date" id="today"></p><h1>Good Morning, <span id="greetingName">Student</span> <span>✦</span></h1><p class="subtitle">Atur prioritas, selesaikan tugas, dan pantau perkembangan belajarmu.</p></div>
+      <div class="top-actions">
+        <button aria-label="Notifications" class="icon-btn" title="Notifications"><svg viewBox="0 0 24 24"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4"></path></svg></button>
+        <div class="profile-dropdown" id="profileDropdown"><button aria-expanded="false" aria-haspopup="true" aria-label="Buka menu akun" class="user-avatar profile-trigger" id="profileMenuButton" type="button"><span id="topUserAvatar">F</span><svg aria-hidden="true" class="profile-chevron" viewBox="0 0 24 24"><path d="m7 10 5 5 5-5"></path></svg></button><div class="profile-menu" hidden id="profileMenu"><div class="profile-menu-heading"><span class="profile-menu-avatar" id="menuUserAvatar">F</span><div><strong id="menuUserName">Fathan</strong><small>Learning Account</small></div></div><div class="profile-menu-divider"></div><button class="profile-menu-item" id="logoutButton" type="button">Keluar dari akun</button></div></div>
+      </div>
+    </header>
+
+    <section class="tasks-page page-view" data-page="tasks" id="tasks">
+      <div class="task-welcome-banner"><div><span class="eyebrow">YOUR PERSONAL WORKSPACE</span><h2>My Tasks <span>✦</span></h2><p>Semua rencana belajar dalam satu tempat. Mulai dari tugas kecil, selesaikan satu per satu, dan lihat progresmu bertumbuh.</p></div><div class="task-banner-art">✓</div></div>
+
+      <div class="task-stats-grid">
+        <article class="task-stat-card"><span class="task-stat-icon purple">▤</span><div><small>Total Tugas</small><strong id="taskTotalCount">0</strong><span>Semua tugas yang tercatat</span></div></article>
+        <article class="task-stat-card"><span class="task-stat-icon orange">◷</span><div><small>Belum Selesai</small><strong id="taskPendingCount">0</strong><span>Masih perlu dikerjakan</span></div></article>
+        <article class="task-stat-card"><span class="task-stat-icon green">✓</span><div><small>Selesai</small><strong id="taskCompletedCount">0</strong><span>Kerja bagus, teruskan!</span></div></article>
+        <article class="task-stat-card"><span class="task-stat-icon blue">↗</span><div><small>Progress</small><strong id="taskProgressCount">0%</strong><span>Penyelesaian seluruh tugas</span></div></article>
+      </div>
+
+      <div class="task-workspace-grid">
+        <section class="task-main-column">
+          <form class="task-create-card task-create-expanded" id="taskForm">
+            <div class="task-create-heading"><div class="task-create-heading-icon"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"></path></svg></div><div><span class="task-create-kicker">PLAN YOUR NEXT MOVE</span><h3>Add a New Task</h3><p>Catat tugas dengan detail yang jelas agar lebih mudah dikerjakan.</p></div><span class="task-create-step">01 / CREATE</span></div>
+            <div class="task-fields">
+              <label class="task-field task-name-field"><span class="task-field-label">Nama tugas</span><input id="taskName" type="text" placeholder="Contoh: Menyelesaikan rangkuman sejarah" maxlength="100" required></label>
+              <label class="task-field"><span class="task-field-label">Mata pelajaran</span><input id="subject" type="text" placeholder="Contoh: Sejarah" maxlength="50" required></label>
+              <label class="task-field"><span class="task-field-label">Deadline</span><input id="deadline" type="date" required></label>
+              <label class="task-field"><span class="task-field-label">Prioritas</span><select id="taskPriority" required><option value="medium">Medium</option><option value="high">High</option><option value="low">Low</option></select></label>
+              <label class="task-field task-name-field"><span class="task-field-label">Catatan tugas (opsional)</span><textarea id="taskDescription" rows="2" maxlength="300" placeholder="Tuliskan instruksi atau hal penting yang perlu diingat..."></textarea></label>
+            </div>
+            <div class="task-create-footer"><p>✧ Kamu bisa mengubah status tugas kapan saja.</p><button type="submit"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"></path></svg> Simpan Tugas</button></div>
+          </form>
+
+          <section class="task-list-panel">
+            <div class="task-list-heading"><div><span class="eyebrow">KEEP MOVING FORWARD</span><h3>Daftar Tugasmu</h3><p>Pilih tugas yang ingin kamu fokuskan hari ini.</p></div><span class="task-count-pill" id="visibleTaskCount">0 tugas</span></div>
+            <div class="task-toolbar"><div class="task-search-wrap"><span>⌕</span><input id="taskSearch" type="search" placeholder="Cari nama tugas atau mata pelajaran..."></div><select id="taskSort" aria-label="Urutkan tugas"><option value="deadline">Deadline terdekat</option><option value="newest">Terbaru ditambahkan</option><option value="priority">Prioritas tertinggi</option></select></div>
+            <div class="task-filter-row"><button class="filter-btn active" data-filter="all">Semua <span id="filterAllCount">0</span></button><button class="filter-btn" data-filter="pending">Belum selesai <span id="filterPendingCount">0</span></button><button class="filter-btn" data-filter="completed">Selesai <span id="filterCompletedCount">0</span></button></div>
+            <div id="taskList" class="task-list"></div>
+          </section>
+        </section>
+
+        <aside class="task-side-column">
+          <section class="task-side-card focus-card"><span class="side-card-icon">✧</span><span class="eyebrow">DAILY REMINDER</span><h3>One task at a time.</h3><p>Kamu tidak harus menyelesaikan semuanya sekaligus. Fokus pada satu tugas, lakukan yang terbaik, lalu lanjutkan ke langkah berikutnya.</p><div class="focus-line"><span></span><span></span><span></span></div></section>
+          <section class="task-side-card"><div class="side-card-heading"><h3>Ringkasan Progress</h3><span>◈</span></div><div class="progress-ring-row"><div class="progress-ring" id="taskProgressRing"><div><strong id="ringPercent">0%</strong><small>complete</small></div></div><div class="progress-ring-copy"><strong id="ringSummary">Ayo mulai!</strong><p id="ringDescription">Tambahkan tugas pertamamu untuk membangun progres belajar.</p></div></div><div class="progress-bar-track"><span id="taskProgressBar"></span></div></section>
+          <section class="task-side-card upcoming-card"><div class="side-card-heading"><h3>Deadline Terdekat</h3><span>◷</span></div><div id="upcomingTaskList" class="upcoming-task-list"><p class="side-empty">Belum ada deadline.</p></div><a href="deadline.html" class="view-deadline-link">Lihat halaman deadline →</a></section>
+        </aside>
+      </div>
+    </section>
+    <footer><p>Designed with ✦ for better learning.</p><span>PR SMART © 2026</span></footer>
+  </main>
+</div>
+<script src="js/app.js"></script><script src="js/tasks.js"></script>
+</body></html>

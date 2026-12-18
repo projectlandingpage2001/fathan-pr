@@ -1,0 +1,17 @@
+<!DOCTYPE html><html lang="id"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Login - PR SMART</title><link rel="stylesheet" href="css/style.css"><link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet"></head><body><section id="authScreen" class="auth-screen"><div class="auth-card"><div class="auth-logo">✦ PR SMART</div><p class="auth-label">YOUR LEARNING SPACE</p><form id="loginForm">
+<h1>Welcome Back!</h1>
+<p>Masuk untuk melanjutkan aktivitas belajarmu.</p>
+<label>Email</label>
+<input id="loginEmail" placeholder="Masukkan email" required="" type="email"/>
+<label>Password</label>
+<div class="password-field"><input id="loginPassword" placeholder="Masukkan password" required="" type="password"/><button aria-label="Tampilkan password" aria-pressed="false" class="toggle-password" title="Tampilkan password" type="button"><svg aria-hidden="true" viewbox="0 0 24 24"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12Z"></path><circle cx="12" cy="12" r="3"></circle></svg></button></div><div class="auth-switch"><a href="lupa-password.html">Lupa Password?</a></div>
+<div class="demo-account">
+<div class="demo-account-heading"><span class="demo-icon">✦</span><div><strong>Akun Demo</strong><small>Coba PR SMART tanpa registrasi</small></div></div>
+<div class="demo-credentials"><span>Email</span><code>fathan123@gmail.com</code></div>
+<div class="demo-credentials"><span>Password</span><code>fathan 123</code></div>
+<button class="demo-fill-btn" id="useDemoAccount" type="button">Gunakan Akun Demo</button>
+</div>
+<p class="auth-error" id="loginError"></p>
+<button type="submit">Login →</button>
+<div class="auth-switch">Belum punya akun? <a href="register.html">Daftar sekarang</a></div>
+</form></div></section><script src="js/auth.js"></script></body></html>
